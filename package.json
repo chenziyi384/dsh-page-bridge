@@ -1,0 +1,34 @@
+{
+  "name": "dsh-page-bridge",
+  "version": "0.2.5",
+  "description": "把你正在看的网页接进 DSH：能读，也能点/填/滚动/跳转（扩展 + 本机接收端 + page_bridge 工具）。",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "browser",
+    "page-reader",
+    "bridge"
+  ],
+  "type": "module",
+  "main": "lib/index.js",
+  "files": [
+    "lib",
+    "extension",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=22",
+    "dsh": ">=0.2.0-rc.2 <0.3.0-0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-tools": ">=0.2.0-rc.2 <0.3.0-0"
+  },
+  "license": "MIT"
+}
